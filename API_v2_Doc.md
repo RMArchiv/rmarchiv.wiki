@@ -23,4 +23,29 @@ request:
   ]
 }
 
-response
+response:
+{
+  "code": 200,
+  "game_id": 12
+}
+
+
+
+add gamefile
+
+request: 
+{
+  "uuid": "UUID vom hochgeladenen file (bekommt man nach dem Upload)",
+  "game_id": 12,
+  "version": "Version",
+  "releasedate_day": 24,
+  "releasedate_month": 11,
+  "releasedate_year": 2003,
+  "filetype": 2 (hier muss ich noch schauen)
+}
+
+response: 
+{
+  "code": 200
+  "gamefile_id": 12
+}
